@@ -191,7 +191,7 @@
     "needle": "^1.0.0",
     "node-static": "^0.7.7",
     "nyc": "^10.0.0",
-    "request": "2.71.0",
+    "request": "2.88.2",
     "request-promise": "^2.0.1",
     "restify": "^4.0.4",
     "restler": "3.4.0",
@@ -200,7 +200,7 @@
     "superagent": "^3.5.0",
     "tap": "^10.0.0",
     "zombie": "^5.0.1",
-    "semantic-release": "^8.2.0"
+    "semantic-release": "^26.0.3"
   },
   "scripts": {
     "unit": "tap --harmony ./tests/test_*.js",
